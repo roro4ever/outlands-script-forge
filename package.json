@@ -1,0 +1,56 @@
+{
+  "name": "outlands-script-forge",
+  "displayName": "OutlandsScriptForge",
+  "description": "Syntax highlighting and formatter for UO Outlands Razor scripts",
+  "version": "0.0.1",
+  "publisher": "Haircules",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ 你的用户名 /outlands-script-forge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ 你的用户名 /outlands-script-forge/issues"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "onLanguage:uorazor"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "uorazor",
+        "aliases": [
+          "UO Outlands Razor Script",
+          "OutlandsScriptForge"
+        ],
+        "extensions": [
+          ".razor"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "uorazor",
+        "scopeName": "source.uorazor",
+        "path": "./syntaxes/uorazor.tmLanguage.json"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": " ^ 1.90.0",
+    "typescript": " ^ 5.0.0"
+  }
+}

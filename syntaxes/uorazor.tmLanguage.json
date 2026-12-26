@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "UO Outlands Razor",
+  "scopeName": "source.uorazor",
+  "patterns": [
+    {
+      "name": "comment.line.double-slash.uorazor",
+      "match": "//.*"
+    },
+    {
+      "name": "comment.line.number-sign.uorazor",
+      "match": "#.*"
+    },
+    {
+      "name": "string.quoted.single.uorazor",
+      "begin": "'",
+      "end": "'",
+      "patterns": []
+    },
+    {
+      "name": "string.quoted.double.uorazor",
+      "begin": "\"",
+      "end": "\"",
+      "patterns": []
+    },
+    {
+      "name": "constant.numeric.hex.uorazor",
+      "match": "0x[0-9A-Fa-f]+"
+    },
+    {
+      "name": "constant.numeric.decimal.uorazor",
+      "match": "\\b\\d+(\\.\\d+)?\\b"
+    },
+    {
+      "name": "keyword.control.uorazor",
+      "match": "\\b(if|elseif|else|endif|while|endwhile|for|endfor|foreach|in|not)\\b"
+    },
+    {
+      "name": "support.function.command.uorazor",
+      "match": "\\b(dclicktype|findtype|findtypelist|targettype|lifttype|getlabel|setvar|setvar!|unsetvar|overhead|say|skill|cast|wait|createlist|pushlist|poplist|clearlist|removelist|createtimer|settimer|removetimer|cooldown|waitforgump|gumpresponse|gumpclose|ignore|unignore|clearignore|warmode|rename|setskill)\\b"
+    },
+    {
+      "name": "support.variable.builtin.uorazor",
+      "match": "\\b(hp|hits|maxhp|maxhits|mana|maxmana|stam|maxstam|str|dex|int|hidden|warmode|poisoned|paralyzed|followers|maxfollowers|weight|maxweight|dead|index|bandaging|cooldown|noto|hue|name|gumpexists|ingump|varexist|diffhits|diffmana|diffstam|diffweight)\\b"
+    },
+    {
+      "name": "keyword.operator.uorazor",
+      "match": "\\b(as)\\b|==|!=|<=|>=|=|<|>"
+    }
+  ]
+}
