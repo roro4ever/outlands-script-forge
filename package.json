@@ -5,19 +5,28 @@
   "version": "0.0.1",
   "publisher": "Haircules",
   "icon": "icon.png",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "outlands",
+    "uo",
+    "razor",
+    "syntax-highlighting",
+    "formatter"
+  ],
+  "categories": [
+    "Programming Languages"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/roro4ever/outlands-script-forge.git"
   },
+  "homepage": "https://github.com/roro4ever/outlands-script-forge#readme",
   "bugs": {
     "url": "https://github.com/roro4ever/outlands-script-forge/issues"
   },
   "engines": {
     "vscode": "^1.90.0"
   },
-  "categories": [
-    "Programming Languages"
-  ],
   "main": "./out/extension.js",
   "activationEvents": [
     "onLanguage:uorazor"
@@ -50,7 +59,7 @@
     "watch": "tsc -watch -p ./"
   },
   "devDependencies": {
-    "@types/vscode": " ^ 1.90.0",
-    "typescript": " ^ 5.0.0"
+    "@types/vscode": "^1.90.0",
+    "typescript": "^5.0.0"
   }
 }

@@ -2,7 +2,7 @@
 A VS Code extension that provides syntax highlighting and formatting support for Outlands scripts.
 
 ## ✨ Features
-![Preview Screenshot](screenshot.png)
+![Preview Screenshot](https://raw.githubusercontent.com/roro4ever/outlands-script-forge/main/screenshot.png)
 - Syntax highlighting for Outlands script
 - Built-in script formatter
 - Custom language configuration (brackets, comments, word matching rules)
