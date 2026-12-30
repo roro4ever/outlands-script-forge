@@ -1,0 +1,22 @@
+{
+  "UORazor basic script template": {
+    "prefix": "uorazor-base",
+    "body": [
+      "// UORazor Script - OutlandsScriptForge",
+      "function main() {",
+      "    ${1:// your code}",
+      "}",
+      "main();"
+    ],
+    "description": "Basic entry template for UORazor scripts",
+    "scope": "uorazor"
+  },
+  "UORazor command call template": {
+    "prefix": "uorazor-cmd",
+    "body": [
+      "cmd.${1:commandName}(${2:args});"
+    ],
+    "description": "Snippet for calling UORazor commands",
+    "scope": "uorazor"
+  }
+}

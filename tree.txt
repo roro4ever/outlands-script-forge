@@ -1,0 +1,600 @@
+文件夹 PATH 列表
+卷序列号为 0001-B420
+D:.
+|   .gitignore
+|   .vscodeignore
+|   CHANGELOG.md
+|   icon.png
+|   language-configuration.json
+|   LICENSE
+|   outlands-script-forge-0.0.1.vsix
+|   package-lock.json
+|   package.json
+|   README.md
+|   screenshot.png
+|   tree.txt
+|   tsconfig.json
+|   vsc-extension-quickstart.md
+|   
++---.github
+|       FUNDING.yml
+|       
++---.vscode
+|       launch.json
+|       
++---node_modules
+|   |   .package-lock.json
+|   |   
+|   +---.bin
+|   |       tsc
+|   |       tsc.cmd
+|   |       tsc.ps1
+|   |       
+|   +---@types
+|   |   \---vscode
+|   |           index.d.ts
+|   |           LICENSE
+|   |           package.json
+|   |           README.md
+|   |           
+|   +---@typescript
+|   |   \---typescript-win32-x64
+|   |       |   LICENSE
+|   |       |   NOTICE.txt
+|   |       |   package.json
+|   |       |   README.md
+|   |       |   
+|   |       \---lib
+|   |               lib.d.ts
+|   |               lib.decorators.d.ts
+|   |               lib.decorators.legacy.d.ts
+|   |               lib.dom.asynciterable.d.ts
+|   |               lib.dom.d.ts
+|   |               lib.dom.iterable.d.ts
+|   |               lib.es2015.collection.d.ts
+|   |               lib.es2015.core.d.ts
+|   |               lib.es2015.d.ts
+|   |               lib.es2015.generator.d.ts
+|   |               lib.es2015.iterable.d.ts
+|   |               lib.es2015.promise.d.ts
+|   |               lib.es2015.proxy.d.ts
+|   |               lib.es2015.reflect.d.ts
+|   |               lib.es2015.symbol.d.ts
+|   |               lib.es2015.symbol.wellknown.d.ts
+|   |               lib.es2016.array.include.d.ts
+|   |               lib.es2016.d.ts
+|   |               lib.es2016.full.d.ts
+|   |               lib.es2016.intl.d.ts
+|   |               lib.es2017.arraybuffer.d.ts
+|   |               lib.es2017.d.ts
+|   |               lib.es2017.date.d.ts
+|   |               lib.es2017.full.d.ts
+|   |               lib.es2017.intl.d.ts
+|   |               lib.es2017.object.d.ts
+|   |               lib.es2017.sharedmemory.d.ts
+|   |               lib.es2017.string.d.ts
+|   |               lib.es2017.typedarrays.d.ts
+|   |               lib.es2018.asyncgenerator.d.ts
+|   |               lib.es2018.asynciterable.d.ts
+|   |               lib.es2018.d.ts
+|   |               lib.es2018.full.d.ts
+|   |               lib.es2018.intl.d.ts
+|   |               lib.es2018.promise.d.ts
+|   |               lib.es2018.regexp.d.ts
+|   |               lib.es2019.array.d.ts
+|   |               lib.es2019.d.ts
+|   |               lib.es2019.full.d.ts
+|   |               lib.es2019.intl.d.ts
+|   |               lib.es2019.object.d.ts
+|   |               lib.es2019.string.d.ts
+|   |               lib.es2019.symbol.d.ts
+|   |               lib.es2020.bigint.d.ts
+|   |               lib.es2020.d.ts
+|   |               lib.es2020.date.d.ts
+|   |               lib.es2020.full.d.ts
+|   |               lib.es2020.intl.d.ts
+|   |               lib.es2020.number.d.ts
+|   |               lib.es2020.promise.d.ts
+|   |               lib.es2020.sharedmemory.d.ts
+|   |               lib.es2020.string.d.ts
+|   |               lib.es2020.symbol.wellknown.d.ts
+|   |               lib.es2021.d.ts
+|   |               lib.es2021.full.d.ts
+|   |               lib.es2021.intl.d.ts
+|   |               lib.es2021.promise.d.ts
+|   |               lib.es2021.string.d.ts
+|   |               lib.es2021.weakref.d.ts
+|   |               lib.es2022.array.d.ts
+|   |               lib.es2022.d.ts
+|   |               lib.es2022.error.d.ts
+|   |               lib.es2022.full.d.ts
+|   |               lib.es2022.intl.d.ts
+|   |               lib.es2022.object.d.ts
+|   |               lib.es2022.regexp.d.ts
+|   |               lib.es2022.string.d.ts
+|   |               lib.es2023.array.d.ts
+|   |               lib.es2023.collection.d.ts
+|   |               lib.es2023.d.ts
+|   |               lib.es2023.full.d.ts
+|   |               lib.es2023.intl.d.ts
+|   |               lib.es2024.arraybuffer.d.ts
+|   |               lib.es2024.collection.d.ts
+|   |               lib.es2024.d.ts
+|   |               lib.es2024.full.d.ts
+|   |               lib.es2024.object.d.ts
+|   |               lib.es2024.promise.d.ts
+|   |               lib.es2024.regexp.d.ts
+|   |               lib.es2024.sharedmemory.d.ts
+|   |               lib.es2024.string.d.ts
+|   |               lib.es2025.collection.d.ts
+|   |               lib.es2025.d.ts
+|   |               lib.es2025.float16.d.ts
+|   |               lib.es2025.full.d.ts
+|   |               lib.es2025.intl.d.ts
+|   |               lib.es2025.iterator.d.ts
+|   |               lib.es2025.promise.d.ts
+|   |               lib.es2025.regexp.d.ts
+|   |               lib.es2026.array.d.ts
+|   |               lib.es2026.collection.d.ts
+|   |               lib.es2026.d.ts
+|   |               lib.es2026.error.d.ts
+|   |               lib.es2026.full.d.ts
+|   |               lib.es2026.iterator.d.ts
+|   |               lib.es2026.json.d.ts
+|   |               lib.es2026.math.d.ts
+|   |               lib.es2026.typedarrays.d.ts
+|   |               lib.es5.d.ts
+|   |               lib.es6.d.ts
+|   |               lib.esnext.d.ts
+|   |               lib.esnext.date.d.ts
+|   |               lib.esnext.decorators.d.ts
+|   |               lib.esnext.disposable.d.ts
+|   |               lib.esnext.full.d.ts
+|   |               lib.esnext.intl.d.ts
+|   |               lib.esnext.iterator.d.ts
+|   |               lib.esnext.modulesource.d.ts
+|   |               lib.esnext.promise.d.ts
+|   |               lib.esnext.sharedmemory.d.ts
+|   |               lib.esnext.temporal.d.ts
+|   |               lib.scripthost.d.ts
+|   |               lib.webworker.asynciterable.d.ts
+|   |               lib.webworker.d.ts
+|   |               lib.webworker.importscripts.d.ts
+|   |               lib.webworker.iterable.d.ts
+|   |               tsc.exe
+|   |               
+|   \---typescript
+|       |   LICENSE
+|       |   NOTICE.txt
+|       |   package.json
+|       |   README.md
+|       |   
+|       +---bin
+|       |       tsc
+|       |       
+|       +---dist
+|       |   +---api
+|       |   |   |   compilerOptions.generated.d.ts
+|       |   |   |   compilerOptions.generated.d.ts.map
+|       |   |   |   compilerOptions.generated.js
+|       |   |   |   compilerOptions.generated.js.map
+|       |   |   |   diagnosticFormatter.d.ts
+|       |   |   |   diagnosticFormatter.d.ts.map
+|       |   |   |   diagnosticFormatter.js
+|       |   |   |   diagnosticFormatter.js.map
+|       |   |   |   diagnosticUtils.d.ts
+|       |   |   |   diagnosticUtils.d.ts.map
+|       |   |   |   diagnosticUtils.js
+|       |   |   |   diagnosticUtils.js.map
+|       |   |   |   fs.d.ts
+|       |   |   |   fs.d.ts.map
+|       |   |   |   fs.js
+|       |   |   |   fs.js.map
+|       |   |   |   fsCallbacks.d.ts
+|       |   |   |   fsCallbacks.d.ts.map
+|       |   |   |   fsCallbacks.js
+|       |   |   |   fsCallbacks.js.map
+|       |   |   |   nodeProcess.d.ts
+|       |   |   |   nodeProcess.d.ts.map
+|       |   |   |   nodeProcess.js
+|       |   |   |   nodeProcess.js.map
+|       |   |   |   options.d.ts
+|       |   |   |   options.d.ts.map
+|       |   |   |   options.js
+|       |   |   |   options.js.map
+|       |   |   |   path.d.ts
+|       |   |   |   path.d.ts.map
+|       |   |   |   path.js
+|       |   |   |   path.js.map
+|       |   |   |   prepareCompilerOptions.generated.d.ts
+|       |   |   |   prepareCompilerOptions.generated.d.ts.map
+|       |   |   |   prepareCompilerOptions.generated.js
+|       |   |   |   prepareCompilerOptions.generated.js.map
+|       |   |   |   printer.d.ts
+|       |   |   |   printer.d.ts.map
+|       |   |   |   printer.js
+|       |   |   |   printer.js.map
+|       |   |   |   proto.d.ts
+|       |   |   |   proto.d.ts.map
+|       |   |   |   proto.generated.d.ts
+|       |   |   |   proto.generated.d.ts.map
+|       |   |   |   proto.generated.js
+|       |   |   |   proto.generated.js.map
+|       |   |   |   proto.js
+|       |   |   |   proto.js.map
+|       |   |   |   sourceFileCache.d.ts
+|       |   |   |   sourceFileCache.d.ts.map
+|       |   |   |   sourceFileCache.js
+|       |   |   |   sourceFileCache.js.map
+|       |   |   |   syncChannel.d.ts
+|       |   |   |   syncChannel.d.ts.map
+|       |   |   |   syncChannel.js
+|       |   |   |   syncChannel.js.map
+|       |   |   |   timing.d.ts
+|       |   |   |   timing.d.ts.map
+|       |   |   |   timing.js
+|       |   |   |   timing.js.map
+|       |   |   |   timingDump.d.ts
+|       |   |   |   timingDump.d.ts.map
+|       |   |   |   timingDump.js
+|       |   |   |   timingDump.js.map
+|       |   |   |   typedPaths.d.ts
+|       |   |   |   typedPaths.d.ts.map
+|       |   |   |   typedPaths.js
+|       |   |   |   typedPaths.js.map
+|       |   |   |   userPreferences.generated.d.ts
+|       |   |   |   userPreferences.generated.d.ts.map
+|       |   |   |   userPreferences.generated.js
+|       |   |   |   userPreferences.generated.js.map
+|       |   |   |   
+|       |   |   +---async
+|       |   |   |       api.d.ts
+|       |   |   |       api.d.ts.map
+|       |   |   |       api.js
+|       |   |   |       api.js.map
+|       |   |   |       client.d.ts
+|       |   |   |       client.d.ts.map
+|       |   |   |       client.js
+|       |   |   |       client.js.map
+|       |   |   |       jsonrpc.d.ts
+|       |   |   |       jsonrpc.d.ts.map
+|       |   |   |       jsonrpc.js
+|       |   |   |       jsonrpc.js.map
+|       |   |   |       transport.d.ts
+|       |   |   |       transport.d.ts.map
+|       |   |   |       transport.js
+|       |   |   |       transport.js.map
+|       |   |   |       transportClient.d.ts
+|       |   |   |       transportClient.d.ts.map
+|       |   |   |       transportClient.js
+|       |   |   |       transportClient.js.map
+|       |   |   |       types.d.ts
+|       |   |   |       types.d.ts.map
+|       |   |   |       types.js
+|       |   |   |       types.js.map
+|       |   |   |       
+|       |   |   +---node
+|       |   |   |       encoder.d.ts
+|       |   |   |       encoder.d.ts.map
+|       |   |   |       encoder.generated.d.ts
+|       |   |   |       encoder.generated.d.ts.map
+|       |   |   |       encoder.generated.js
+|       |   |   |       encoder.generated.js.map
+|       |   |   |       encoder.js
+|       |   |   |       encoder.js.map
+|       |   |   |       msgpack.d.ts
+|       |   |   |       msgpack.d.ts.map
+|       |   |   |       msgpack.js
+|       |   |   |       msgpack.js.map
+|       |   |   |       node.d.ts
+|       |   |   |       node.d.ts.map
+|       |   |   |       node.generated.d.ts
+|       |   |   |       node.generated.d.ts.map
+|       |   |   |       node.generated.js
+|       |   |   |       node.generated.js.map
+|       |   |   |       node.infrastructure.d.ts
+|       |   |   |       node.infrastructure.d.ts.map
+|       |   |   |       node.infrastructure.js
+|       |   |   |       node.infrastructure.js.map
+|       |   |   |       node.js
+|       |   |   |       node.js.map
+|       |   |   |       protocol.d.ts
+|       |   |   |       protocol.d.ts.map
+|       |   |   |       protocol.generated.d.ts
+|       |   |   |       protocol.generated.d.ts.map
+|       |   |   |       protocol.generated.js
+|       |   |   |       protocol.generated.js.map
+|       |   |   |       protocol.js
+|       |   |   |       protocol.js.map
+|       |   |   |       wtf8.d.ts
+|       |   |   |       wtf8.d.ts.map
+|       |   |   |       wtf8.js
+|       |   |   |       wtf8.js.map
+|       |   |   |       
+|       |   |   \---sync
+|       |   |           api.d.ts
+|       |   |           api.d.ts.map
+|       |   |           api.js
+|       |   |           api.js.map
+|       |   |           client.d.ts
+|       |   |           client.d.ts.map
+|       |   |           client.js
+|       |   |           client.js.map
+|       |   |           generatorSupport.d.ts
+|       |   |           generatorSupport.d.ts.map
+|       |   |           generatorSupport.js
+|       |   |           generatorSupport.js.map
+|       |   |           transport.d.ts
+|       |   |           transport.d.ts.map
+|       |   |           transport.js
+|       |   |           transport.js.map
+|       |   |           transportClient.d.ts
+|       |   |           transportClient.d.ts.map
+|       |   |           transportClient.js
+|       |   |           transportClient.js.map
+|       |   |           types.d.ts
+|       |   |           types.d.ts.map
+|       |   |           types.js
+|       |   |           types.js.map
+|       |   |           
+|       |   +---ast
+|       |   |       ast.d.ts
+|       |   |       ast.d.ts.map
+|       |   |       ast.generated.d.ts
+|       |   |       ast.generated.d.ts.map
+|       |   |       ast.generated.js
+|       |   |       ast.generated.js.map
+|       |   |       ast.js
+|       |   |       ast.js.map
+|       |   |       astnav.d.ts
+|       |   |       astnav.d.ts.map
+|       |   |       astnav.js
+|       |   |       astnav.js.map
+|       |   |       clone.d.ts
+|       |   |       clone.d.ts.map
+|       |   |       clone.js
+|       |   |       clone.js.map
+|       |   |       factory.generated.d.ts
+|       |   |       factory.generated.d.ts.map
+|       |   |       factory.generated.js
+|       |   |       factory.generated.js.map
+|       |   |       index.d.ts
+|       |   |       index.d.ts.map
+|       |   |       index.js
+|       |   |       index.js.map
+|       |   |       is.d.ts
+|       |   |       is.d.ts.map
+|       |   |       is.generated.d.ts
+|       |   |       is.generated.d.ts.map
+|       |   |       is.generated.js
+|       |   |       is.generated.js.map
+|       |   |       is.js
+|       |   |       is.js.map
+|       |   |       jsdoc.d.ts
+|       |   |       jsdoc.d.ts.map
+|       |   |       jsdoc.js
+|       |   |       jsdoc.js.map
+|       |   |       modifiers.d.ts
+|       |   |       modifiers.d.ts.map
+|       |   |       modifiers.js
+|       |   |       modifiers.js.map
+|       |   |       scanner.d.ts
+|       |   |       scanner.d.ts.map
+|       |   |       scanner.js
+|       |   |       scanner.js.map
+|       |   |       spanMap.d.ts
+|       |   |       spanMap.d.ts.map
+|       |   |       spanMap.js
+|       |   |       spanMap.js.map
+|       |   |       spanMapTypes.generated.d.ts
+|       |   |       spanMapTypes.generated.d.ts.map
+|       |   |       spanMapTypes.generated.js
+|       |   |       spanMapTypes.generated.js.map
+|       |   |       utils.d.ts
+|       |   |       utils.d.ts.map
+|       |   |       utils.js
+|       |   |       utils.js.map
+|       |   |       visitor.d.ts
+|       |   |       visitor.d.ts.map
+|       |   |       visitor.generated.d.ts
+|       |   |       visitor.generated.d.ts.map
+|       |   |       visitor.generated.js
+|       |   |       visitor.generated.js.map
+|       |   |       visitor.js
+|       |   |       visitor.js.map
+|       |   |       
+|       |   +---internal
+|       |   |       utils.d.ts
+|       |   |       utils.d.ts.map
+|       |   |       utils.js
+|       |   |       utils.js.map
+|       |   |       
+|       |   +---vscode
+|       |   |       extensionApi.d.ts
+|       |   |       extensionApi.d.ts.map
+|       |   |       extensionApi.js
+|       |   |       extensionApi.js.map
+|       |   |       moduleLoader.d.ts
+|       |   |       moduleLoader.d.ts.map
+|       |   |       moduleLoader.js
+|       |   |       moduleLoader.js.map
+|       |   |       protocol.generated.d.ts
+|       |   |       protocol.generated.d.ts.map
+|       |   |       protocol.generated.js
+|       |   |       protocol.generated.js.map
+|       |   |       
+|       |   \---wasm
+|       |           index.d.ts
+|       |           index.d.ts.map
+|       |           index.js
+|       |           index.js.map
+|       |           transport.d.ts
+|       |           transport.d.ts.map
+|       |           transport.js
+|       |           transport.js.map
+|       |           wasi.d.ts
+|       |           wasi.d.ts.map
+|       |           wasi.js
+|       |           wasi.js.map
+|       |           
+|       +---enums
+|       |       caseSensitivity.d.ts
+|       |       caseSensitivity.js
+|       |       characterCodes.d.ts
+|       |       characterCodes.js
+|       |       checkFlags.d.ts
+|       |       checkFlags.js
+|       |       commentDirectiveType.d.ts
+|       |       commentDirectiveType.js
+|       |       completionItemKind.d.ts
+|       |       completionItemKind.js
+|       |       diagnosticCategory.d.ts
+|       |       diagnosticCategory.js
+|       |       diagnosticDirectivePolicy.d.ts
+|       |       diagnosticDirectivePolicy.js
+|       |       elementFlags.d.ts
+|       |       elementFlags.js
+|       |       emitFlags.d.ts
+|       |       emitFlags.js
+|       |       emitOnly.d.ts
+|       |       emitOnly.js
+|       |       indexKind.d.ts
+|       |       indexKind.js
+|       |       internalSymbolName.d.ts
+|       |       internalSymbolName.js
+|       |       jsDeclarationKind.d.ts
+|       |       jsDeclarationKind.js
+|       |       jsxEmit.d.ts
+|       |       jsxEmit.js
+|       |       languageVariant.d.ts
+|       |       languageVariant.js
+|       |       modifierFlags.d.ts
+|       |       modifierFlags.js
+|       |       moduleDetectionKind.d.ts
+|       |       moduleDetectionKind.js
+|       |       moduleKind.d.ts
+|       |       moduleKind.js
+|       |       moduleResolutionKind.d.ts
+|       |       moduleResolutionKind.js
+|       |       newLineKind.d.ts
+|       |       newLineKind.js
+|       |       nodeBuilderFlags.d.ts
+|       |       nodeBuilderFlags.js
+|       |       nodeFlags.d.ts
+|       |       nodeFlags.js
+|       |       objectFlags.d.ts
+|       |       objectFlags.js
+|       |       outerExpressionKinds.d.ts
+|       |       outerExpressionKinds.js
+|       |       regularExpressionFlags.d.ts
+|       |       regularExpressionFlags.js
+|       |       scriptKind.d.ts
+|       |       scriptKind.js
+|       |       scriptTarget.d.ts
+|       |       scriptTarget.js
+|       |       signatureFlags.d.ts
+|       |       signatureFlags.js
+|       |       signatureKind.d.ts
+|       |       signatureKind.js
+|       |       spanMapFeature.d.ts
+|       |       spanMapFeature.js
+|       |       spanMapFidelity.d.ts
+|       |       spanMapFidelity.js
+|       |       spanMapKind.d.ts
+|       |       spanMapKind.js
+|       |       symbolFlags.d.ts
+|       |       symbolFlags.js
+|       |       symbolFormatFlags.d.ts
+|       |       symbolFormatFlags.js
+|       |       symbolOwnerKind.d.ts
+|       |       symbolOwnerKind.js
+|       |       syntaxKind.d.ts
+|       |       syntaxKind.js
+|       |       tokenFlags.d.ts
+|       |       tokenFlags.js
+|       |       typeFlags.d.ts
+|       |       typeFlags.js
+|       |       typeFormatFlags.d.ts
+|       |       typeFormatFlags.js
+|       |       typePredicateKind.d.ts
+|       |       typePredicateKind.js
+|       |       
+|       +---lib
+|       |       getExePath.d.ts
+|       |       getExePath.js
+|       |       tsc.js
+|       |       version.cjs
+|       |       version.d.cts
+|       |       
+|       +---schemas
+|       |       contentmapper.schema.json
+|       |       jsconfig.schema.json
+|       |       tsconfig.schema.json
+|       |       
+|       \---vendor
+|           \---vscode-jsonrpc
+|               |   License.txt
+|               |   package.json
+|               |   README.md
+|               |   
+|               +---lib
+|               |   +---browser
+|               |   |       main.d.ts
+|               |   |       main.js
+|               |   |       ril.d.ts
+|               |   |       ril.js
+|               |   |       
+|               |   +---common
+|               |   |       api.d.ts
+|               |   |       api.js
+|               |   |       cancellation.d.ts
+|               |   |       cancellation.js
+|               |   |       connection.d.ts
+|               |   |       connection.js
+|               |   |       disposable.d.ts
+|               |   |       disposable.js
+|               |   |       encoding.d.ts
+|               |   |       encoding.js
+|               |   |       events.d.ts
+|               |   |       events.js
+|               |   |       is.d.ts
+|               |   |       is.js
+|               |   |       linkedMap.d.ts
+|               |   |       linkedMap.js
+|               |   |       messageBuffer.d.ts
+|               |   |       messageBuffer.js
+|               |   |       messageReader.d.ts
+|               |   |       messageReader.js
+|               |   |       messages.d.ts
+|               |   |       messages.js
+|               |   |       messageWriter.d.ts
+|               |   |       messageWriter.js
+|               |   |       ral.d.ts
+|               |   |       ral.js
+|               |   |       semaphore.d.ts
+|               |   |       semaphore.js
+|               |   |       sharedArrayCancellation.d.ts
+|               |   |       sharedArrayCancellation.js
+|               |   |       
+|               |   \---node
+|               |           main.d.ts
+|               |           main.js
+|               |           ril.d.ts
+|               |           ril.js
+|               |           
+|               \---typings
+|                       thenable.d.ts
+|                       
++---out
+|       extension.js
+|       extension.js.map
+|       formatter.js
+|       formatter.js.map
+|       
++---src
+|       extension.ts
+|       formatter.ts
+|       
+\---syntaxes
+        uorazor.tmLanguage.json
+        

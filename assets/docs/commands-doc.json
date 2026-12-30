@@ -1,0 +1,26 @@
+[
+  {
+    "name": "cmd.print",
+    "signature": "cmd.print(message)",
+    "description": "Prints a message to the console",
+    "params": [
+      {
+        "name": "message",
+        "type": "string",
+        "desc": "Content to output"
+      }
+    ]
+  },
+  {
+    "name": "cmd.sleep",
+    "signature": "cmd.sleep(ms)",
+    "description": "Pauses script execution for a given time",
+    "params": [
+      {
+        "name": "ms",
+        "type": "number",
+        "desc": "Duration in milliseconds"
+      }
+    ]
+  }
+]

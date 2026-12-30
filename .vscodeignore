@@ -1,6 +1,5 @@
 # 依赖、编译输出
 node_modules
-out
 *.vsix
 
 # 源码 TypeScript（扩展运行只需要编译后的js）
